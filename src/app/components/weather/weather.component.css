@@ -1,0 +1,82 @@
+.weather-app {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #a8c0ff, #c2e9fb);
+  font-family: 'Segoe UI', sans-serif;
+  padding: 25px;
+  color: #2c3e50;
+}
+
+/* CARD PRINCIPAL */
+.main-weather-card {
+  text-align: center;
+  margin-bottom: 30px;
+  background: rgba(255,255,255,0.6);
+  padding: 30px;
+  border-radius: 30px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+.main-icon {
+  font-size: 50px;
+}
+
+.main-temp {
+  font-size: 65px;
+  font-weight: 300;
+  margin: 10px 0;
+}
+
+.wind {
+  font-size: 15px;
+}
+
+/* LISTA DIARIA */
+.daily-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.day-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(255,255,255,0.7);
+  padding: 18px;
+  border-radius: 25px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.05);
+  transition: transform 0.2s ease;
+}
+
+.day-card:hover {
+  transform: scale(1.02);
+}
+
+.day-name {
+  width: 60px;
+  font-weight: 500;
+}
+
+.icon-small {
+  font-size: 22px;
+}
+
+.temps {
+  display: flex;
+  gap: 10px;
+}
+
+.max {
+  color: #ff7b54;
+  font-weight: bold;
+}
+
+.min {
+  color: #5dade2;
+}
+
+.wind-small {
+  font-size: 13px;
+  opacity: 0.8;
+}

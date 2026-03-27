@@ -1,0 +1,51 @@
+<div class="weather-app" *ngIf="weatherData">
+
+  <!-- CARD PRINCIPAL -->
+  <div class="main-weather-card">
+
+    <div class="main-icon">
+      {{ getWeatherIcon(weatherData.current_weather.weathercode) }}
+    </div>
+
+    <div class="main-temp">
+      {{ weatherData.current_weather.temperature }}°C
+    </div>
+
+    <div class="wind">
+      🌬 {{ weatherData.current_weather.windspeed }} km/h
+    </div>
+
+  </div>
+
+  <!-- LISTA DIARIA -->
+  <div class="daily-list">
+
+    <div class="day-card"
+         *ngFor="let day of weatherData.daily.time; let i = index">
+
+      <div class="day-name">
+        {{ day | date:'EEE' }}
+      </div>
+
+      <div class="icon-small">
+        {{ getWeatherIcon(weatherData.daily.weathercode[i]) }}
+      </div>
+
+      <div class="temps">
+        <span class="max">
+          {{ weatherData.daily.temperature_2m_max[i] }}°
+        </span>
+        <span class="min">
+          {{ weatherData.daily.temperature_2m_min[i] }}°
+        </span>
+      </div>
+
+      <div class="wind-small">
+        {{ weatherData.daily.windspeed_10m_max[i] }} km/h
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
